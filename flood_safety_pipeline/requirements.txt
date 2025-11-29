@@ -1,0 +1,32 @@
+# Flood Safety Detection Pipeline
+# ================================
+
+# Core
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# YOLO Detection
+ultralytics>=8.0.0
+
+# LLM API
+openai>=1.0.0
+
+# Optional: HTTP requests for webhooks
+requests>=2.28.0
+
+# Optional: For MQTT alerts
+# paho-mqtt>=1.6.0
+
+# Optional: For better progress bars
+# tqdm>=4.65.0
+
+# Optional: For GPU acceleration (uncomment based on your setup)
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Development
+# -----------
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+
